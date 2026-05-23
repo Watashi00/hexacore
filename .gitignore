@@ -1,0 +1,18 @@
+# Build
+build/
+bin/
+obj/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Dependencies
+third_party/
+_deps/
